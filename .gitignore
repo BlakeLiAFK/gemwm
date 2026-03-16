@@ -1,0 +1,9 @@
+# testdata output
+testdata/original.png
+testdata/watermarked.png
+testdata/cleaned.png
+testdata/watermarked_clean.png
+testdata/gen_test_image.go
+
+# binary
+/gemwm
